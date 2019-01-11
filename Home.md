@@ -7,14 +7,26 @@ The underlying issue or intent of some pull requests has been fixed or obviated 
  * ~~https://github.com/samuel/go-zookeeper/pull/140~~
  * ~~https://github.com/samuel/go-zookeeper/pull/141~~
  * ~~https://github.com/samuel/go-zookeeper/pull/142~~
+ * ~~https://github.com/samuel/go-zookeeper/pull/183~~
 
 # Integrated Upstream Pull Requests
 These changes have been applied more or less as-is.
+ * ~~https://github.com/samuel/go-zookeeper/pull/188~~
 
 # Closed Upstream Issues
 
+# Pending Upstream Issues
+ * https://github.com/samuel/go-zookeeper/issues/157
+   * Uncache DNS
+
 # Interesting Pull Requests
  * https://github.com/samuel/go-zookeeper/pull/110
+ * https://github.com/samuel/go-zookeeper/pull/136
  * https://github.com/samuel/go-zookeeper/pull/146
  * https://github.com/samuel/go-zookeeper/pull/168
- * https://github.com/samuel/go-zookeeper/pull/183 
+ * https://github.com/samuel/go-zookeeper/pull/186
+   * Unclear this is still relevant, `go test -race` seems to run OK. 
+ * https://github.com/samuel/go-zookeeper/pull/191
+   * Relevant to DNS.
+ * https://github.com/samuel/go-zookeeper/pull/206
+   * Dynamic config.
