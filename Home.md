@@ -11,18 +11,18 @@ The underlying issue or intent of some pull requests has been fixed or obviated 
 
 # Integrated Upstream Pull Requests
 These changes have been applied more or less as-is.
+ * ~~https://github.com/samuel/go-zookeeper/pull/146~~
  * ~~https://github.com/samuel/go-zookeeper/pull/188~~
 
 # Closed Upstream Issues
+ * ~~https://github.com/samuel/go-zookeeper/issues/157~~
+   * Uncache DNS by using `WithHostProvider(&SimpleDNSHostProvider{})`
 
 # Pending Upstream Issues
- * https://github.com/samuel/go-zookeeper/issues/157
-   * Uncache DNS
 
 # Interesting Pull Requests
  * https://github.com/samuel/go-zookeeper/pull/110
  * https://github.com/samuel/go-zookeeper/pull/136
- * https://github.com/samuel/go-zookeeper/pull/146
  * https://github.com/samuel/go-zookeeper/pull/168
  * https://github.com/samuel/go-zookeeper/pull/186
    * Unclear this is still relevant, `go test -race` seems to run OK. 
