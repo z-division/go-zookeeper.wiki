@@ -26,7 +26,7 @@ These changes have been applied more or less as-is.
  * https://github.com/samuel/go-zookeeper/pull/168
  * https://github.com/samuel/go-zookeeper/pull/186
    * Unclear this is still relevant, `go test -race` seems to run OK. 
- * https://github.com/samuel/go-zookeeper/pull/191
-   * Relevant to DNS.
+ * ~~https://github.com/samuel/go-zookeeper/pull/191~~~
+   * Relevant to DNS re-resolve, but seems complex. Probably better to focus on #206.
  * https://github.com/samuel/go-zookeeper/pull/206
    * Dynamic config.
