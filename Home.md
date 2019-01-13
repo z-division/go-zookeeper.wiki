@@ -21,12 +21,17 @@ These changes have been applied more or less as-is.
 # Pending Upstream Issues
 
 # Interesting Pull Requests
+
+## Remove Watch API
  * https://github.com/samuel/go-zookeeper/pull/110
  * https://github.com/samuel/go-zookeeper/pull/136
+## Locking Example
  * https://github.com/samuel/go-zookeeper/pull/168
+## Race Fix
  * https://github.com/samuel/go-zookeeper/pull/186
    * Unclear this is still relevant, `go test -race` seems to run OK. 
+## DNS Fix
  * ~~https://github.com/samuel/go-zookeeper/pull/191~~
    * Relevant to DNS re-resolve, but seems complex. Probably better to focus on #206.
+## Dynamic Config 3.5 API
  * https://github.com/samuel/go-zookeeper/pull/206
-   * Dynamic config.
