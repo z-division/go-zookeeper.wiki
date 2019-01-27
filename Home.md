@@ -13,6 +13,7 @@ The underlying issue or intent of some pull requests has been fixed or obviated 
 These changes have been applied more or less as-is.
  * ~~https://github.com/samuel/go-zookeeper/pull/146~~
  * ~~https://github.com/samuel/go-zookeeper/pull/188~~
+ * ~~https://github.com/samuel/go-zookeeper/pull/206~~
 
 # Closed Upstream Issues
  * ~~https://github.com/samuel/go-zookeeper/issues/157~~
@@ -23,6 +24,8 @@ These changes have been applied more or less as-is.
 # Interesting Pull Requests
 
 ## Remove Watch API
+These are good ideas, but fundamentally incompatible with this version of the API.
+Defer integration until we have semantic versioning.
  * https://github.com/samuel/go-zookeeper/pull/110
  * https://github.com/samuel/go-zookeeper/pull/136
 ## Locking Example
@@ -33,5 +36,3 @@ These changes have been applied more or less as-is.
 ## DNS Fix
  * ~~https://github.com/samuel/go-zookeeper/pull/191~~
    * Relevant to DNS re-resolve, but seems complex. Probably better to focus on #206.
-## Dynamic Config 3.5 API
- * https://github.com/samuel/go-zookeeper/pull/206
